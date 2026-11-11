@@ -18,6 +18,7 @@ different columns.
 
 from __future__ import division
 
+import utils.session
 import numbers
 import warnings
 

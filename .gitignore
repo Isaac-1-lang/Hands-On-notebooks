@@ -5,7 +5,6 @@
 *.pyc
 .DS_Store
 .ipynb_checkpoints
-.vscode/
 checkpoint
 logs/*
 tf_logs/*
@@ -21,3 +20,5 @@ datasets/spam
 datasets/titanic
 datasets/words
 
+config.bat
+node_modules
